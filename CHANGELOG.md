@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2](https://github.com/hondzik/predistribuce-consumption-profiles/compare/v1.0.1...v1.0.2) (2026-12-27)
+
+
+### Bug Fixes
+
+* Update requirements for habluetooth and bluetooth-auto-recovery integration ([c4063c3](https://github.com/hondzik/predistribuce-consumption-profiles/commit/c4063c3f40e66ce1d54a95e5404a901252e95e0d))
+
 ## [1.0.1](https://github.com/hondzik/predistribuce-consumption-profiles/compare/v1.0.0...v1.0.1) (2026-10-26)
 
 
